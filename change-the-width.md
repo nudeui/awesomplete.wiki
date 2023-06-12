@@ -1,0 +1,1 @@
+How to change width to 100%?
